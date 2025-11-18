@@ -1,0 +1,17 @@
+warehouse:
+  type: postgres
+  host: localhost
+  port: 5432
+  database: analytics
+  user: ci_user
+  password: ${WAREHOUSE_PASS}
+
+monitors:
+  - name: orders
+    table: public.orders
+    freshness:
+      field: loaded_at
+      max_age_hours: 24
+
+alerting:
+  slack_webhook: ${SLACK_WEBHOOK}

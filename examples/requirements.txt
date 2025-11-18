@@ -1,0 +1,9 @@
+typer[all]
+sqlalchemy
+psycopg2-binary
+pandas
+pyyaml
+slack-sdk
+fastapi
+uvicorn
+requests
